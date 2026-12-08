@@ -32,9 +32,9 @@
   <!-- CSS-only intro: eye blinks, then the portfolio is revealed automatically. -->
   <div class="intro-screen" aria-label="VinSight eye intro">
     <p class="intro-note">A LITTLE WINDOW INTO MY WORLD</p>
-    <div class="eye-frame"><img src="images/vinsight-eye-transparent.png" alt="VinSight eye logo"><span
+    <div class="eye-frame"><img src="images/vinsight-eye-transparent.webp" alt="VinSight eye logo"><span
         class="eyelid"></span></div>
-    <img class="intro-logo" src="images/vinsight-logo-transparent.png" alt="VinSight">
+    <img class="intro-logo" src="images/vinsight-logo-transparent.webp" alt="VinSight">
     <p class="intro-caption">LOOK CLOSER. THINK DEEPER.</p>
     <div class="intro-progress"><span></span></div>
   </div>
@@ -44,7 +44,7 @@
     <div class="ambient ambient-two"></div>
     <div class="grain"></div>
     <header class="topbar">
-      <a href="#home" class="brand"><img src="images/vinsight-logo-transparent.png" alt="VinSight logo"></a>
+      <a href="#home" class="brand"><img src="images/vinsight-logo-transparent.webp" alt="VinSight logo"></a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a><a href="#skills">Things I use</a><a href="#projects">Projects</a><a
           href="#experience">My journey</a><a class="nav-contact" href="#contact">Say hello ↗</a>
@@ -68,7 +68,7 @@
           <div class="hero-index"><span>01 / 06</span><span>SCROLL TO EXPLORE ↓</span></div>
         </div>
         <div class="hero-visual">
-          <div class="photo-paper"><span class="tape"></span><img src="images/profile.jpg"
+          <div class="photo-paper"><span class="tape"></span><img src="images/profile.webp"
               alt="Portrait of Jolz Vincent Barosa wearing glasses and a black polo shirt">
             <div class="photo-caption"><span>FIG. 01</span><span>THE PERSON BEHIND THE SCREEN</span></div>
           </div>
@@ -81,19 +81,16 @@
         <div class="section-heading">
           <p class="eyebrow">01 — A QUICK HELLO</p>
           <h2>A little <em>introduction.</em></h2>
-          <p>A short video note from me. This space is ready for your 30-second introduction.</p>
+          <p>A short introduction to the person, ideas, and curiosity behind VinSight.</p>
         </div>
         <div class="video-paper">
-          <div class="video-topline"><span>VIDEO NOTE / 001</span><span>00:30</span></div>
-          <div class="video-empty"><span class="play-outline">▶</span>
-            <p>Your introduction video will live here.</p><small>Add your MP4 file as
-              <code>videos/intro.mp4</code></small>
-          </div>
+          <div class="video-topline"><span>VIDEO NOTE / 001</span><span>00:35</span></div>
+          <video class="intro-video" controls playsinline preload="metadata" poster="images/intro-poster.jpg">
+            <source src="videos/intro.mp4" type="video/mp4">
+            Your browser does not support HTML video. Please try a modern browser.
+          </video>
           <div class="video-bottomline"><span>PRESS PLAY WHEN READY</span><span>VINSIGHT ARCHIVE</span></div>
         </div>
-        <video controls playsinline>
-          <source src="videos/intro.mp4" type="video/mp4">
-        </video>
       </section>
 
       <section id="about" class="section-wrap section-pad">
@@ -164,8 +161,8 @@
         </div>
         <div class="projects-grid">
           <a class="project-card" href="#projects">
-            <div class="project-art art-gallery"><strong>VS.</strong><em>little moments,<br>lasting feelings.</em>
-              <div class="art-shapes"><i></i><i></i><i></i></div>
+            <div class="project-art art-gallery" aria-label="VinSentiments photo gallery preview">
+              <div class="mock-window gallery-window"><div class="mock-top"><span>V/S</span><i></i><i></i><i></i></div><div class="gallery-title">little moments<span>lasting feelings.</span></div><div class="gallery-tiles"><i></i><i></i><i></i><i></i></div></div>
             </div>
             <div class="project-meta"><span>01 / PERSONAL WEBSITE</span><span>HTML · CSS ↗</span></div>
             <h3>VinSentiments</h3>
@@ -175,8 +172,8 @@
           </a>
           <a class="project-card" href="https://www.figma.com/design/Oqmz4I8BddGokA8PHnOKnz/VinScents" target="_blank"
             rel="noopener noreferrer">
-            <div class="project-art art-scents"><strong>V/SCENTS</strong><em>find a scent<br>that feels like you.</em>
-              <div class="bottle"></div>
+            <div class="project-art art-scents" aria-label="VinScents perfume shop prototype preview">
+              <div class="mock-window scents-window"><div class="mock-top"><span>V/SCENTS</span><small>THE SCENT EDIT</small></div><div class="scent-copy">find a scent<br><em>that feels like you.</em></div><div class="perfume-bottle"><i></i><b>V/S</b></div><span class="scent-caption">EAU DE PARFUM · 01</span></div>
             </div>
             <div class="project-meta"><span>02 / BUSINESS PROTOTYPE</span><span>FIGMA ↗</span></div>
             <h3>VinScents</h3>
@@ -187,8 +184,8 @@
           </a>
           <a class="project-card" href="https://www.figma.com/design/j2e5huDFGAV5kOC8szCIN0/WATT-S-UP" target="_blank"
             rel="noopener noreferrer">
-            <div class="project-art art-watts"><strong>WATT’S UP?</strong><em>stay informed.<br>stay prepared.</em>
-              <div class="bolt">ϟ</div>
+            <div class="project-art art-watts" aria-label="Watt’s Up community electricity updates app preview">
+              <div class="mock-window watts-window"><div class="mock-top"><span>WATT’S UP</span><small>CAPIZ · COMMUNITY</small></div><div class="power-status"><i></i><span>POWER STATUS</span><b>Service update</b><small>Stay informed. Stay prepared.</small></div><div class="power-bars"><i></i><i></i><i></i></div><div class="power-actions"><span>OUTAGE MAP</span><span>REPORT ISSUE</span></div></div>
             </div>
             <div class="project-meta"><span>03 / COMMUNITY APP</span><span>FIGMA ↗</span></div>
             <h3>WATT’S UP</h3>
@@ -199,8 +196,8 @@
           </a>
           <a class="project-card" href="https://www.figma.com/design/gx6BpCOMrg2CH9arjWCDb5/COEO" target="_blank"
             rel="noopener noreferrer">
-            <div class="project-art art-coeo"><strong>COEO</strong><em>connecting care,<br>one patient at a time.</em>
-              <div class="cross">✚</div>
+            <div class="project-art art-coeo" aria-label="COEO clinic services and appointment hub preview">
+              <div class="mock-window coeo-window"><div class="mock-top"><span>COEO</span><small>CARE, CONNECTED</small></div><div class="coeo-welcome">Your care,<br><em>in one place.</em></div><div class="clinic-row"><i>✚</i><span>Appointments<small>Find a clinic visit</small></span><b>›</b></div><div class="clinic-row"><i>♡</i><span>Patient support<small>We're here to help</small></span><b>›</b></div></div>
             </div>
             <div class="project-meta"><span>04 / HEALTHCARE HUB</span><span>FIGMA ↗</span></div>
             <h3>COEO</h3>
@@ -235,10 +232,19 @@
               great experience, and I’m grateful to have been part of it.</p>
             <div class="signature">a memory worth keeping ~</div>
           </article>
-          <div class="exhibit-gallery">
-            <div class="exhibit-photo large"><span>PHOTO NOTE 01</span><b>ADD EXHIBIT PHOTO</b></div>
-            <div class="exhibit-photo"><span>PHOTO NOTE 02</span><b>ADD PHOTO</b></div>
-            <div class="exhibit-photo"><span>PHOTO NOTE 03</span><b>ADD PHOTO</b></div>
+          <div class="exhibit-gallery" aria-label="Photos from my exhibit experience">
+            <figure class="exhibit-photo large">
+              <img src="images/exhibit-experience-01.webp" alt="At the exhibit, exploring an interactive computer game station." loading="lazy">
+              <figcaption><span>EXHIBIT MOMENT 01</span><b>Exploring the interactive exhibits</b></figcaption>
+            </figure>
+            <figure class="exhibit-photo">
+              <img src="images/exhibit-experience-02.webp" alt="A photobooth activity displayed on a laptop during the exhibit." loading="lazy">
+              <figcaption><span>EXHIBIT MOMENT 02</span><b>Photobooth fun</b></figcaption>
+            </figure>
+            <figure class="exhibit-photo">
+              <img src="images/exhibit-experience-03.webp" alt="Watching and enjoying an interactive game with friends at the exhibit." loading="lazy">
+              <figcaption><span>EXHIBIT MOMENT 03</span><b>Trying the games</b></figcaption>
+            </figure>
             <p>three little frames from the day ✳</p>
           </div>
         </div>
@@ -246,7 +252,7 @@
 
       <section id="contact" class="section-wrap contact-section section-pad">
         <div class="contact-card"><span class="eyebrow">06 — THE LAST PAGE</span>
-          <div class="contact-eye"><img src="images/vinsight-eye-transparent.png" alt="VinSight eye symbol"></div>
+          <div class="contact-eye"><img src="images/vinsight-eye-transparent.webp" alt="VinSight eye symbol"></div>
           <h2>Have an <em>idea?</em><br>Let’s connect.</h2>
           <p>Thanks for taking a closer look at my world. I’m always open to learning, sharing ideas, and connecting
             with people who enjoy creating meaningful things.</p><a class="button-primary"
@@ -259,6 +265,14 @@
       </section>
     </main>
   </div>
+  <script>
+    // Show the supplied landscape cover before playback, then frame the portrait video naturally.
+    const introVideo = document.querySelector('.intro-video');
+    if (introVideo) {
+      introVideo.addEventListener('play', () => introVideo.classList.add('is-playing'));
+      introVideo.addEventListener('ended', () => introVideo.classList.remove('is-playing'));
+    }
+  </script>
 </body>
 
 </html>
