@@ -29,6 +29,7 @@
 </head>
 
 <body class="font-fredoka text-winter antialiased">
+  <div class="reading-progress" aria-hidden="true"><span></span></div>
   <!-- CSS-only intro: eye blinks, then the portfolio is revealed automatically. -->
   <div class="intro-screen" aria-label="VinSight eye intro">
     <p class="intro-note">A LITTLE WINDOW INTO MY WORLD</p>
@@ -62,16 +63,34 @@
           <p class="hero-description">Welcome to VinSight — a closer look into my ideas, projects, and journey as an IT
             student. I really love to learn by creating, experimenting, and turning small ideas into something
             meaningful.</p>
-          <p class="handwritten">“A jack of all trades, but a master of none.”</p>
+          <div class="typing-note" aria-label="Currently exploring creativity, technology, and new ideas.">
+            <span class="typing-prefix">CURRENTLY EXPLORING</span>
+            <span class="typing-text" aria-hidden="true"></span><span class="typing-caret" aria-hidden="true"></span>
+          </div>
           <div class="hero-actions"><a class="button-primary" href="#projects">Explore my work ↘</a><a class="text-link"
               href="#about">Read my story ↗</a></div>
           <div class="hero-index"><span>01 / 06</span><span>SCROLL TO EXPLORE ↓</span></div>
         </div>
         <div class="hero-visual">
-          <div class="photo-paper"><span class="tape"></span><img src="images/profile.webp"
-              alt="Portrait of Jolz Vincent Barosa wearing glasses and a black polo shirt">
-            <div class="photo-caption"><span>FIG. 01</span><span>THE PERSON BEHIND THE SCREEN</span></div>
-          </div>
+          <button class="profile-flip" type="button" aria-label="Flip profile card" aria-pressed="false">
+            <span class="flip-inner">
+              <span class="flip-face flip-front">
+                <span class="photo-paper"><span class="tape"></span><img src="images/profile-formal.jpeg"
+                    alt="Formal portrait wearing a white collared shirt and black glasses">
+                  <span class="photo-caption"><span>FIG. 01</span><span>THE PERSON BEHIND THE SCREEN</span></span>
+                  <span class="flip-hint">↻ CLICK TO FLIP</span>
+                </span>
+              </span>
+              <span class="flip-face flip-back">
+                <span class="flip-back-inner"><span class="paper-label">A LITTLE ABOUT THE PERSON BEHIND THE
+                    SCREEN</span><strong>Many interests.<br>One curious mind.</strong><span class="flip-quote">“A jack
+                    of all trades, but a master of none.”</span><span class="flip-divider"></span><span
+                    class="flip-intro">Learning through creativity, trying new things, and turning ideas into
+                    experiences.</span><span class="flip-facts"><i>✳ Curious by nature</i><i>✳ Creative by heart</i><i>✳
+                      Always learning</i></span><small>CLICK TO TURN BACK ↻</small></span>
+              </span>
+            </span>
+          </button>
           <div class="floating-stamp">MADE OF<br>IDEAS &<br>CURIOSITY ✳</div>
           <p class="scribble">this is my<br>little corner ↗</p>
         </div>
@@ -84,8 +103,9 @@
           <p>A short introduction to the person, ideas, and curiosity behind VinSight.</p>
         </div>
         <div class="video-paper">
-          <div class="video-topline"><span>VIDEO NOTE / 001</span><span>00:35</span></div>
-          <video class="intro-video" controls playsinline preload="metadata" poster="images/intro-poster.jpg">
+          <div class="video-topline"><span>VIDEO NOTE / 001</span><span>00:34</span></div>
+          <video class="intro-video" controls playsinline preload="metadata" poster="images/intro-poster.webp"
+            aria-label="Portfolio introduction video">
             <source src="videos/intro.mp4" type="video/mp4">
             Your browser does not support HTML video. Please try a modern browser.
           </video>
@@ -162,7 +182,11 @@
         <div class="projects-grid">
           <a class="project-card" href="#projects">
             <div class="project-art art-gallery" aria-label="VinSentiments photo gallery preview">
-              <div class="mock-window gallery-window"><div class="mock-top"><span>V/S</span><i></i><i></i><i></i></div><div class="gallery-title">little moments<span>lasting feelings.</span></div><div class="gallery-tiles"><i></i><i></i><i></i><i></i></div></div>
+              <div class="mock-window gallery-window">
+                <div class="mock-top"><span>V/S</span><i></i><i></i><i></i></div>
+                <div class="gallery-title">little moments<span>lasting feelings.</span></div>
+                <div class="gallery-tiles"><i></i><i></i><i></i><i></i></div>
+              </div>
             </div>
             <div class="project-meta"><span>01 / PERSONAL WEBSITE</span><span>HTML · CSS ↗</span></div>
             <h3>VinSentiments</h3>
@@ -173,7 +197,11 @@
           <a class="project-card" href="https://www.figma.com/design/Oqmz4I8BddGokA8PHnOKnz/VinScents" target="_blank"
             rel="noopener noreferrer">
             <div class="project-art art-scents" aria-label="VinScents perfume shop prototype preview">
-              <div class="mock-window scents-window"><div class="mock-top"><span>V/SCENTS</span><small>THE SCENT EDIT</small></div><div class="scent-copy">find a scent<br><em>that feels like you.</em></div><div class="perfume-bottle"><i></i><b>V/S</b></div><span class="scent-caption">EAU DE PARFUM · 01</span></div>
+              <div class="mock-window scents-window">
+                <div class="mock-top"><span>V/SCENTS</span><small>THE SCENT EDIT</small></div>
+                <div class="scent-copy">find a scent<br><em>that feels like you.</em></div>
+                <div class="perfume-bottle"><i></i><b>V/S</b></div><span class="scent-caption">EAU DE PARFUM · 01</span>
+              </div>
             </div>
             <div class="project-meta"><span>02 / BUSINESS PROTOTYPE</span><span>FIGMA ↗</span></div>
             <h3>VinScents</h3>
@@ -185,7 +213,13 @@
           <a class="project-card" href="https://www.figma.com/design/j2e5huDFGAV5kOC8szCIN0/WATT-S-UP" target="_blank"
             rel="noopener noreferrer">
             <div class="project-art art-watts" aria-label="Watt’s Up community electricity updates app preview">
-              <div class="mock-window watts-window"><div class="mock-top"><span>WATT’S UP</span><small>CAPIZ · COMMUNITY</small></div><div class="power-status"><i></i><span>POWER STATUS</span><b>Service update</b><small>Stay informed. Stay prepared.</small></div><div class="power-bars"><i></i><i></i><i></i></div><div class="power-actions"><span>OUTAGE MAP</span><span>REPORT ISSUE</span></div></div>
+              <div class="mock-window watts-window">
+                <div class="mock-top"><span>WATT’S UP</span><small>CAPIZ · COMMUNITY</small></div>
+                <div class="power-status"><i></i><span>POWER STATUS</span><b>Service update</b><small>Stay informed.
+                    Stay prepared.</small></div>
+                <div class="power-bars"><i></i><i></i><i></i></div>
+                <div class="power-actions"><span>OUTAGE MAP</span><span>REPORT ISSUE</span></div>
+              </div>
             </div>
             <div class="project-meta"><span>03 / COMMUNITY APP</span><span>FIGMA ↗</span></div>
             <h3>WATT’S UP</h3>
@@ -197,7 +231,14 @@
           <a class="project-card" href="https://www.figma.com/design/gx6BpCOMrg2CH9arjWCDb5/COEO" target="_blank"
             rel="noopener noreferrer">
             <div class="project-art art-coeo" aria-label="COEO clinic services and appointment hub preview">
-              <div class="mock-window coeo-window"><div class="mock-top"><span>COEO</span><small>CARE, CONNECTED</small></div><div class="coeo-welcome">Your care,<br><em>in one place.</em></div><div class="clinic-row"><i>✚</i><span>Appointments<small>Find a clinic visit</small></span><b>›</b></div><div class="clinic-row"><i>♡</i><span>Patient support<small>We're here to help</small></span><b>›</b></div></div>
+              <div class="mock-window coeo-window">
+                <div class="mock-top"><span>COEO</span><small>CARE, CONNECTED</small></div>
+                <div class="coeo-welcome">Your care,<br><em>in one place.</em></div>
+                <div class="clinic-row"><i>✚</i><span>Appointments<small>Find a clinic visit</small></span><b>›</b>
+                </div>
+                <div class="clinic-row"><i>♡</i><span>Patient support<small>We're here to help</small></span><b>›</b>
+                </div>
+              </div>
             </div>
             <div class="project-meta"><span>04 / HEALTHCARE HUB</span><span>FIGMA ↗</span></div>
             <h3>COEO</h3>
@@ -233,17 +274,20 @@
             <div class="signature">a memory worth keeping ~</div>
           </article>
           <div class="exhibit-gallery" aria-label="Photos from my exhibit experience">
-            <figure class="exhibit-photo large">
-              <img src="images/exhibit-experience-01.webp" alt="At the exhibit, exploring an interactive computer game station." loading="lazy">
-              <figcaption><span>EXHIBIT MOMENT 01</span><b>Exploring the interactive exhibits</b></figcaption>
+            <figure class="exhibit-photo large" tabindex="0" role="button" aria-label="Open exhibit photo 1">
+              <img src="images/exhibit-experience-01.webp" alt="A photobooth moment captured during the exhibit."
+                loading="lazy">
+              <figcaption><span>EXHIBIT MOMENT 01</span><b>A photobooth moment</b></figcaption>
             </figure>
-            <figure class="exhibit-photo">
-              <img src="images/exhibit-experience-02.webp" alt="A photobooth activity displayed on a laptop during the exhibit." loading="lazy">
-              <figcaption><span>EXHIBIT MOMENT 02</span><b>Photobooth fun</b></figcaption>
+            <figure class="exhibit-photo" tabindex="0" role="button" aria-label="Open exhibit photo">
+              <img src="images/exhibit-experience-02.webp"
+                alt="Trying an interactive game at one of the exhibit stations." loading="lazy">
+              <figcaption><span>EXHIBIT MOMENT 02</span><b>Trying the interactive game</b></figcaption>
             </figure>
-            <figure class="exhibit-photo">
-              <img src="images/exhibit-experience-03.webp" alt="Watching and enjoying an interactive game with friends at the exhibit." loading="lazy">
-              <figcaption><span>EXHIBIT MOMENT 03</span><b>Trying the games</b></figcaption>
+            <figure class="exhibit-photo" tabindex="0" role="button" aria-label="Open exhibit photo">
+              <img src="images/exhibit-experience-03.webp" alt="A moment worth replaying activity with friends."
+                loading="lazy">
+              <figcaption><span>EXHIBIT MOMENT 03</span><b>A moment worth replaying</b></figcaption>
             </figure>
             <p>three little frames from the day ✳</p>
           </div>
@@ -265,13 +309,97 @@
       </section>
     </main>
   </div>
+  <button class="back-to-top" type="button" aria-label="Back to top">↑</button>
+  <div class="photo-lightbox" role="dialog" aria-modal="true" aria-label="Exhibit photo viewer" hidden>
+    <button class="lightbox-close" type="button" aria-label="Close photo viewer">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Previous photo">‹</button>
+    <figure><img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lightbox-next" type="button" aria-label="Next photo">›</button>
+    <p class="lightbox-counter"></p>
+  </div>
   <script>
-    // Show the supplied landscape cover before playback, then frame the portrait video naturally.
+
     const introVideo = document.querySelector('.intro-video');
     if (introVideo) {
       introVideo.addEventListener('play', () => introVideo.classList.add('is-playing'));
       introVideo.addEventListener('ended', () => introVideo.classList.remove('is-playing'));
     }
+
+    const typingTarget = document.querySelector('.typing-text');
+    if (typingTarget && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const phrases = ['creativity & technology', 'new ideas and experiences', 'designing with purpose', 'learning something new'];
+      let phraseIndex = 0, letterIndex = 0, deleting = false;
+      const typeNext = () => {
+        const phrase = phrases[phraseIndex];
+        typingTarget.textContent = phrase.slice(0, letterIndex);
+        if (!deleting && letterIndex < phrase.length) { letterIndex++; setTimeout(typeNext, 72); }
+        else if (!deleting) { deleting = true; setTimeout(typeNext, 1350); }
+        else if (letterIndex > 0) { letterIndex--; setTimeout(typeNext, 34); }
+        else { deleting = false; phraseIndex = (phraseIndex + 1) % phrases.length; setTimeout(typeNext, 320); }
+      };
+      typeNext();
+    } else if (typingTarget) {
+      typingTarget.textContent = 'creativity & technology';
+    }
+
+    const profileFlip = document.querySelector('.profile-flip');
+    profileFlip?.addEventListener('click', () => {
+      const flipped = profileFlip.classList.toggle('is-flipped');
+      profileFlip.setAttribute('aria-pressed', String(flipped));
+    });
+
+    const revealTargets = document.querySelectorAll('.section-heading, .paper-card, .mini-note, .traits, .skill-card, .project-card, .video-paper, .exhibit-photo, .contact-card');
+    revealTargets.forEach((el, index) => { el.classList.add('reveal'); el.style.setProperty('--reveal-delay', `${(index % 4) * 85}ms`); });
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => { if (entry.isIntersecting) { entry.target.classList.add('is-visible'); observer.unobserve(entry.target); } });
+      }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+      revealTargets.forEach(el => revealObserver.observe(el));
+    } else revealTargets.forEach(el => el.classList.add('is-visible'));
+
+    const progressBar = document.querySelector('.reading-progress span');
+    const topButton = document.querySelector('.back-to-top');
+    const updateScrollUI = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (progressBar) progressBar.style.width = `${max > 0 ? (window.scrollY / max) * 100 : 0}%`;
+      topButton?.classList.toggle('is-visible', window.scrollY > 550);
+    };
+    window.addEventListener('scroll', updateScrollUI, { passive: true }); updateScrollUI();
+    topButton?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const galleryFigures = [...document.querySelectorAll('.exhibit-photo')];
+    const lightbox = document.querySelector('.photo-lightbox');
+    const lightboxImage = lightbox?.querySelector('img');
+    const lightboxCaption = lightbox?.querySelector('figcaption');
+    const lightboxCounter = lightbox?.querySelector('.lightbox-counter');
+    let galleryIndex = 0;
+    const showGalleryImage = (index) => {
+      galleryIndex = (index + galleryFigures.length) % galleryFigures.length;
+      const figure = galleryFigures[galleryIndex];
+      const image = figure.querySelector('img');
+      lightboxImage.src = image.currentSrc || image.src; lightboxImage.alt = image.alt;
+      lightboxCaption.textContent = figure.querySelector('figcaption b')?.textContent || image.alt;
+      lightboxCounter.textContent = `${galleryIndex + 1} / ${galleryFigures.length}`;
+    };
+    const closeLightbox = () => { lightbox.hidden = true; document.body.classList.remove('lightbox-open'); };
+    galleryFigures.forEach((figure, index) => {
+      const open = () => { showGalleryImage(index); lightbox.hidden = false; document.body.classList.add('lightbox-open'); lightbox.querySelector('.lightbox-close').focus(); };
+      figure.addEventListener('click', open);
+      figure.addEventListener('keydown', event => { if (event.key === 'Enter' || event.key === ' ') { event.preventDefault(); open(); } });
+    });
+    lightbox?.querySelector('.lightbox-close')?.addEventListener('click', closeLightbox);
+    lightbox?.querySelector('.lightbox-prev')?.addEventListener('click', () => showGalleryImage(galleryIndex - 1));
+    lightbox?.querySelector('.lightbox-next')?.addEventListener('click', () => showGalleryImage(galleryIndex + 1));
+    lightbox?.addEventListener('click', event => { if (event.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', event => {
+      if (lightbox && !lightbox.hidden) {
+        if (event.key === 'Escape') closeLightbox();
+        if (event.key === 'ArrowLeft') showGalleryImage(galleryIndex - 1);
+        if (event.key === 'ArrowRight') showGalleryImage(galleryIndex + 1);
+      }
+    });
   </script>
 </body>
 
