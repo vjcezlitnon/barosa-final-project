@@ -80,7 +80,6 @@ a {
    }
 }
 
-/* The logo eye blinks twice, then CSS reveals the portfolio. No JavaScript. */
 .intro-screen {
    position: fixed;
    inset: 0;
@@ -1645,7 +1644,6 @@ footer {
    color: #65809a
 }
 
-/* Light, floating decorative details keep the page lively without distracting. */
 .section-heading:after {
    content: "✦";
    position: absolute;
